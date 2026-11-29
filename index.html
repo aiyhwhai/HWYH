@@ -239,7 +239,7 @@ footer p{max-width:62ch;font-size:.9rem;color:var(--muted)}
     <div class="rail">
       <h2>Flight plan</h2>
       <ol class="route">
-        <li><div><h3>Liftoff</h3><p>The launch pad is pump.fun.</p></div></li>
+        <li><div><h3>Liftoff</h3><p>Launched on pump.fun on 29 November 2026.</p></div></li>
         <li><div><h3>The Moon</h3><p>The classic stop. The flock waves and keeps going.</p></div></li>
         <li><div><h3>Jupiter</h3><p>The biggest planet, for the biggest flock.</p></div></li>
       </ol>
@@ -263,13 +263,13 @@ footer p{max-width:62ch;font-size:.9rem;color:var(--muted)}
           <h3>Join the flock</h3>
           <p>Follow the RocketSheep and take a seat next to the leader.</p>
           <div class="links">
+            <a class="btn btn-gold" href="https://pump.fun/coin/2jw72Az3i6TqcGcFcd61ZB1JtmpKCHrKjpt7udajpump" target="_blank" rel="noopener">See the coin on pump.fun</a>
             <a class="btn btn-line" href="https://t.me/+bZVNKXLy4b8zNzI0" target="_blank" rel="noopener">Telegram</a>
             <a class="btn btn-line" href="https://x.com/aiyhwhai" target="_blank" rel="noopener">X (Twitter)</a>
-            <span class="btn is-soon" data-link="pumpfun" data-label="pump.fun">pump.fun<small>link coming soon</small></span>
-          </div>
+                      </div>
           <div class="contract">
-            <div><span>Token contract address</span><code id="ca">Not published yet</code></div>
-            <button class="btn btn-line" type="button" id="copyCa" disabled>Copy address</button>
+            <div><span>Token contract address</span><code id="ca">2jw72Az3i6TqcGcFcd61ZB1JtmpKCHrKjpt7udajpump</code></div>
+            <button class="btn btn-line" type="button" id="copyCa">Copy address</button>
           </div>
           <p class="note">Only trust the address shown on this page.</p>
         </div>
@@ -290,7 +290,7 @@ footer p{max-width:62ch;font-size:.9rem;color:var(--muted)}
   'use strict';
 
   /* Links to fill in. An empty value keeps its button marked "link coming soon". */
-  var LINKS = { contact: '', telegram: 'https://t.me/+bZVNKXLy4b8zNzI0', x: 'https://x.com/aiyhwhai', pumpfun: '', contract: '' };
+  var LINKS = { contact: '', telegram: 'https://t.me/+bZVNKXLy4b8zNzI0', x: 'https://x.com/aiyhwhai', pumpfun: 'https://pump.fun/coin/2jw72Az3i6TqcGcFcd61ZB1JtmpKCHrKjpt7udajpump', contract: '2jw72Az3i6TqcGcFcd61ZB1JtmpKCHrKjpt7udajpump' };
 
   var doc = document, root = doc.documentElement;
   var calm = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
